@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Self-Check Kiosk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<!-- NAV -->
+<nav class="navbar">
+  <button id="chartBtn">BMI Chart</button>
+</nav>
+
+<header>
+  <h1>Health Self-Check Kiosk</h1>
+  <p>Check your BMI and get instant health insights</p>
+</header>
+
+<main>
+  <div class="container" id="mainContainer">
+
+    <form id="bmiForm">
+
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" id="name" required>
+      </div>
+
+      <div class="input-group">
+        <label>Age</label>
+        <input type="number" id="age" required>
+      </div>
+
+      <div class="input-group">
+        <label>Sex</label>
+        <select id="sex" required>
+          <option value="">Select</option>
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Weight (kg)</label>
+        <input type="number" id="weight" required>
+      </div>
+
+      <div class="input-group">
+        <label>Height (cm)</label>
+        <input type="number" id="height" required>
+      </div>
+
+      <div class="buttons">
+        <button type="submit">Check BMI</button>
+        <button type="reset" class="reset">Reset</button>
+      </div>
+
+    </form>
+
+    <section id="resultCard" class="hidden"></section>
+
+  </div>
+</main>
+
+<!-- BMI CHART OVERLAY -->
+<section id="chartPanel">
+  <div class="chart-container">
+
+    <h2>BMI Classification Guide</h2>
+
+    <div class="chart-grid">
+      <div class="chart-card underweight">
+        <h3>Underweight</h3>
+        <p>&lt; 18.5</p>
+      </div>
+
+      <div class="chart-card normal">
+        <h3>Normal</h3>
+        <p>18.5 – 24.9</p>
+      </div>
+
+      <div class="chart-card overweight">
+        <h3>Overweight</h3>
+        <p>25 – 29.9</p>
+      </div>
+
+      <div class="chart-card obese">
+        <h3>Obese</h3>
+        <p>30+</p>
+      </div>
+    </div>
+
+    <button id="closeChart">Back</button>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Health Kiosk | Developed by Mark Elijah Manzano</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
